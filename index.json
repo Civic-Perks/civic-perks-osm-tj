@@ -1,0 +1,64 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "TJ",
+  "name": "TJ"
+ },
+ "at": "2026-12-09T20:18:53Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 32122,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 9713,
+   "bytes": 899809,
+   "south": 36.677,
+   "north": 38.5204
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 8968,
+   "bytes": 899794,
+   "south": 38.5204,
+   "north": 38.8574
+  },
+  {
+   "file": "places/part-0003.json",
+   "count": 11112,
+   "bytes": 899780,
+   "south": 38.8575,
+   "north": 40.2465
+  },
+  {
+   "file": "places/part-0004.json",
+   "count": 2329,
+   "bytes": 243930,
+   "south": 40.2464,
+   "north": 41.0783
+  }
+ ],
+ "bytes": 2943313,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 3612,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 3612,
+    "bytes": 356082,
+    "south": 36.6678,
+    "north": 40.9967
+   }
+  ],
+  "bytes": 356082
+ },
+ "repository": "civic-perks-osm-tj",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 0
+}
