@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":38.64,"west":70.64,"north":38.65,"east":70.65},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/3959368062",38.64061,70.64714,"Doctor's Surgery","amenity/doctors"],["node/3959368064",38.64076,70.64736,"","amenity/school"]]}

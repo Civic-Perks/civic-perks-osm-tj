@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":40.31,"west":70.37,"north":40.32,"east":70.38},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1587299792",40.31701,70.3705,"Конибодом","public_transport/station"],["way/928237164",40.31804,70.37201,"","public_transport/platform"]]}
