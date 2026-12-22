@@ -4,42 +4,42 @@
   "iso": "TJ",
   "name": "Tajikistan"
  },
- "at": "2026-12-09T20:18:53Z",
+ "at": "2026-12-22T10:46:31Z",
  "source": "OpenStreetMap, Geofabrik extract",
  "license": "ODbL-1.0",
  "attribution": "\u00a9 OpenStreetMap contributors",
- "count": 32122,
+ "count": 32218,
  "parts": [
   {
    "file": "places/part-0001.json",
-   "count": 9713,
-   "bytes": 899809,
+   "count": 9701,
+   "bytes": 899786,
    "south": 36.677,
-   "north": 38.5204
+   "north": 38.52
   },
   {
    "file": "places/part-0002.json",
-   "count": 8968,
-   "bytes": 899794,
-   "south": 38.5204,
-   "north": 38.8574
+   "count": 8940,
+   "bytes": 899859,
+   "south": 38.5199,
+   "north": 38.8169
   },
   {
    "file": "places/part-0003.json",
-   "count": 11112,
-   "bytes": 899780,
-   "south": 38.8575,
-   "north": 40.2465
+   "count": 11117,
+   "bytes": 899801,
+   "south": 38.8177,
+   "north": 40.2373
   },
   {
    "file": "places/part-0004.json",
-   "count": 2329,
-   "bytes": 243930,
-   "south": 40.2464,
+   "count": 2460,
+   "bytes": 257671,
+   "south": 40.2373,
    "north": 41.0783
   }
  ],
- "bytes": 2943313,
+ "bytes": 2957117,
  "maxBytesPerPart": 900000,
  "row": "[id, lat, lon, name, kind]",
  "cities": {
@@ -50,15 +50,24 @@
    {
     "file": "cities/part-0001.json",
     "count": 3612,
-    "bytes": 356082,
+    "bytes": 356119,
     "south": 36.6678,
     "north": 40.9967
    }
   ],
-  "bytes": 356082
+  "bytes": 356119
+ },
+ "transport": {
+  "schema": "civic-perks.osm-transport/country/1",
+  "at": "2026-12-22T10:46:31Z",
+  "count": 1404,
+  "routes": 35,
+  "parts": 1,
+  "routeParts": 1,
+  "index": "transport/index.json"
  },
  "repository": "civic-perks-osm-tj",
  "repositoryOf": 1,
  "repositoryIndex": 1,
- "cells": 8529
+ "cells": 8532
 }
